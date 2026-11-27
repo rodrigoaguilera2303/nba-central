@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi MyNBA | NBA Central</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                NBA <span>CENTRAL</span>
+            </div>
+            <a href="index.html" class="volver">Volver al inicio</a>
+        </nav>
+    </header>
+
+    <main class="pagina-mynba">
+
+        <h1>PORTLAND TRAIL BLAZERS</h1>
+        <p class="subtitulo">Mi franquicia NBA 2K26 · Temporada 2026/27</p>
+
+        <section class="resumen-mynba">
+            <h2>Resumen de temporada</h2>
+
+            <div class="estadisticas-resumen">
+                <div class="estadistica-card">
+                    <h3>Victorias</h3>
+                    <p id="victoriasPortland">0</p>
+                </div>
+
+                <div class="estadistica-card">
+                    <h3>Derrotas</h3>
+                    <p id="derrotasPortland">0</p>
+                </div>
+
+                <div class="estadistica-card">
+                    <h3>Porcentaje</h3>
+                    <p id="porcentajePortland">0%</p>
+                </div>
+
+                <div class="estadistica-card">
+                    <h3>Posición</h3>
+                    <p id="posicionPortland">--</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tabla-posiciones">
+    <h2>Tabla de posiciones NBA</h2>
+
+    <div class="contenedor-tabla">
+        <table>
+            <thead>
+                <tr>
+                    <th>Pos.</th>
+                    <th>Equipo</th>
+                    <th>PG</th>
+                    <th>PP</th>
+                    <th>%</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaEquipos">
+                <!-- Los equipos se agregarán con JavaScript -->
+            </tbody>
+        </table>
+    </div>
+</section>
+
+        <section class="rankings-mynba">
+    <h2>Rankings de la NBA</h2>
+    <div class="formulario-jugadores">
+    <h3>Agregar jugador</h3>
+
+    <input type="text" id="nombreJugador" placeholder="Nombre del jugador">
+
+    <input type="text" id="equipoJugador" placeholder="Equipo">
+
+    <input type="number" id="puntosJugador" placeholder="Puntos por partido" step="0.1" min="0">
+
+    <input type="number" id="rebotesJugador" placeholder="Rebotes por partido" step="0.1" min="0">
+
+    <input type="number" id="asistenciasJugador" placeholder="Asistencias por partido" step="0.1" min="0">
+
+    <button onclick="agregarJugador()">Agregar jugador</button>
+</div>
+
+    <h3>Top 15 - Puntos por partido (PTS)</h3>
+
+    <div class="contenedor-tabla">
+        <table>
+            <thead>
+                <tr>
+                    <th>Pos.</th>
+                    <th>Jugador</th>
+                    <th>Equipo</th>
+                    <th>PTS</th>
+                    <th>REB</th>
+                    <th>AST</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaTopPuntos">
+            </tbody>
+        </table>
+    </div>
+</section>
+
+        <section class="plantilla-mynba">
+            <h2>Estadísticas de Portland</h2>
+            <p>Todos los jugadores de la plantilla</p>
+        </section>
+
+        <section class="resultados-mynba">
+            <h2>Resultados y calendario</h2>
+            <p>Partidos de Portland Trail Blazers</p>
+        </section>
+
+    </main>
+<script src="mynba.js"></script>
+</body>
+</html>

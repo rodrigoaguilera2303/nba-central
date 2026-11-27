@@ -1,0 +1,409 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #101522;
+    color: white;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #111827;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid #e63946;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #e63946;
+}
+
+.temporada {
+    color: #aab4c3;
+    font-size: 0.9rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e63946;
+}
+
+
+
+.cta-button {
+    background-color: #e63946;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 2rem;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #2455a4;
+}
+
+/* PÁGINA PRINCIPAL */
+
+#inicio {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 25px;
+    text-align: center;
+}
+
+#inicio h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+#inicio > p {
+    color: #aab4c3;
+    margin-bottom: 40px;
+}
+
+.secciones-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.seccion-card {
+    min-height: 350px;
+    padding: 40px 25px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid #34445c;
+}
+
+.lesiones-card {
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
+    url("lesiones.png") center/cover;
+}
+
+.mynba-card {
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
+    url("mynba.jpg") center/cover;
+}
+
+.seccion-card h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.seccion-card p {
+    color: #e0e0e0;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+    .secciones-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* EFECTOS DE LAS TARJETAS */
+
+.seccion-card {
+    transition: transform 0.3s ease, border 0.3s ease;
+}
+
+.seccion-card:hover {
+    transform: translateY(-8px);
+    border: 1px solid #e63946;
+}
+
+/* BOTONES */
+
+.cta-button {
+    background-color: #e63946;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.cta-button:hover {
+    background-color: #2455a4;
+}
+
+/* PAGINA DE LESIONES */
+
+.pagina-lesiones {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 25px;
+}
+
+.pagina-lesiones h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #aab4c3;
+    margin-bottom: 40px;
+}
+
+.volver {
+    color: white;
+    text-decoration: none;
+    background-color: #e63946;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.volver:hover {
+    background-color: #2455a4;
+}
+
+.tabla-lesiones {
+    background-color: #171e2b;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #34445c;
+}
+
+.tabla-lesiones h2 {
+    margin-bottom: 20px;
+}
+
+.tabla-lesiones table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-lesiones th,
+.tabla-lesiones td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #34445c;
+}
+
+.tabla-lesiones th {
+    background-color: #2455a4;
+}
+
+.tabla-lesiones td {
+    color: #dce3ed;
+}
+
+@media (max-width: 600px) {
+    .tabla-lesiones {
+        overflow-x: auto;
+    }
+
+    .tabla-lesiones table {
+        min-width: 550px;
+    }
+}
+
+/* FORMULARIO DE LESIONES */
+
+.formulario-lesiones {
+    background-color: #171e2b;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #34445c;
+    margin-bottom: 30px;
+}
+
+.formulario-lesiones h2 {
+    margin-bottom: 20px;
+}
+
+#form-lesion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 20px;
+}
+
+#form-lesion label {
+    font-weight: bold;
+}
+
+#form-lesion input {
+    padding: 12px;
+    border: 1px solid #34445c;
+    border-radius: 6px;
+    background-color: #101522;
+    color: white;
+    width: 100%;
+}
+
+#form-lesion button {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 600px) {
+    #form-lesion {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================
+   MI MyNBA
+========================= */
+
+.pagina-mynba {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.pagina-mynba h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.pagina-mynba .subtitulo {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #aaa;
+}
+
+/* Secciones */
+
+.pagina-mynba section {
+    background: #151b29;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    border: 1px solid #29344a;
+}
+
+.pagina-mynba section h2 {
+    color: #ffffff;
+    margin-bottom: 20px;
+    border-left: 4px solid #e31837;
+    padding-left: 12px;
+}
+
+/* Resumen */
+
+.estadisticas-resumen {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.estadistica-card {
+    background: #202a3c;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.estadistica-card h3 {
+    color: #aaa;
+    font-size: 15px;
+}
+
+.estadistica-card p {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Adaptación a celulares */
+
+@media (max-width: 700px) {
+    .estadisticas-resumen {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pagina-mynba h1 {
+        font-size: 26px;
+    }
+}
+/* Tabla de posiciones MyNBA */
+
+.contenedor-tabla {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.contenedor-tabla table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+    min-width: 500px;
+}
+
+.contenedor-tabla th {
+    background: #202a3c;
+    color: #ffffff;
+    padding: 14px;
+    text-align: center;
+}
+
+.contenedor-tabla td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #29344a;
+}
+
+.contenedor-tabla tbody tr:hover {
+    background: #202a3c;
+}
+.titulo-conferencia td {
+    background: #e31837;
+    color: white;
+    font-weight: bold;
+    text-align: left;
+    padding: 15px;
+    letter-spacing: 1px;
+}

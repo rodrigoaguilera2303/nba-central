@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesiones NBA - NBA Central</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                NBA <span>CENTRAL</span>
+            </div>
+
+            <a href="index.html" class="volver">Volver al inicio</a>
+        </nav>
+    </header>
+
+    <main class="pagina-lesiones">
+
+        <h1>LESIONES NBA</h1>
+
+        <p class="subtitulo">
+            Informe de jugadores lesionados de la temporada 2026/27
+        </p>
+
+
+<section class="formulario-lesiones">
+
+    <h2>Registrar nueva lesión</h2>
+
+    <form id="form-lesion">
+
+        <label>Nombre del jugador</label>
+        <input type="text" id="jugador" placeholder="Ej: LeBron James" required>
+
+        <label>Equipo</label>
+        <input type="text" id="equipo" placeholder="Ej: Lakers" required>
+
+        <label>Tipo de lesión</label>
+        <input type="text" id="lesion" placeholder="Ej: Lesión de tobillo" required>
+
+        <label>Fecha de inicio</label>
+        <input type="date" id="fecha-inicio" required>
+
+        <button type="submit" class="cta-button">
+            Agregar lesión
+        </button>
+
+    </form>
+
+</section>
+
+        <section class="tabla-lesiones">
+
+            <h2>Informe de lesiones</h2>
+
+            
+<table>
+    <thead>
+        <tr>
+            <th>Jugador</th>
+            <th>Equipo</th>
+            <th>Lesión</th>
+            <th>Fecha de inicio</th>
+            <th>Fecha de regreso</th>
+            <th>Estado</th>
+            <th>Duración</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Jugador de ejemplo</td>
+            <td>Lakers</td>
+            <td>Tobillo</td>
+            <td>20/10/2026</td>
+            <td>Por definir</td>
+            <td>Fuera</td>
+            <td>En curso</td>
+        </tr>
+    </tbody>
+</table>
+
+
+        </section>
+
+    </main>
+<script src="lesiones.js"></script>
+</body>
+</html>
